@@ -6,7 +6,7 @@
 
 ***
 
-**Method** : `GET`
+**Method** : `POST`
 
 ***
 
