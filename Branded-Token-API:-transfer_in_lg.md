@@ -2,7 +2,7 @@
 
 ***
 
-**URL** : http://www.tapx.io/v0.1/transfer_in_lg
+**URL** : https://www.tapx.io/api/v0.1/transfer_in_lg
 
 ***
 
@@ -41,4 +41,4 @@ The response is a json string. The json string include follows.
 
 ***
 
-http://www.tapx.io/v0.1/create_lgid?appid=1&appkey=j13Yk21Jzx108&lgid=u_121&lgid=u_123&symbol=gdp&asset=100
+https://www.tapx.io/api/v0.1/transfer_in_lg?appid=1&appkey=j13Yk21Jzx108&lgid=u_121&lgid=u_123&symbol=gdp&asset=100
