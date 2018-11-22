@@ -2,7 +2,7 @@
 
 ***
 
-**URL** : http://www.tapx.io/v0.1/create_lgid
+**URL** : https://www.tapx.io/api/v0.1/create_lgid
 
 ***
 
