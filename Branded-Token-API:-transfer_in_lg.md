@@ -41,4 +41,4 @@ The response is a json string. The json string include follows.
 
 ***
 
-https://www.tapx.io/api/v0.1/transfer_in_lg?appid=1&appkey=j13Yk21Jzx108&lgid=u_121&lgid=u_123&symbol=gdp&asset=100
+https://www.tapx.io/api/v0.1/transfer_in_lg?appid=YOU_APP_ID&appkey=YOU_APP_KEY&symbol=YOU_SYMBOL&lgid=YOU_LGID&asset=100
