@@ -39,4 +39,4 @@ The response is a json string. The json string include follows.
 
 ***
 
-http://www.tapx.io/v0.1/create_lgid?appid=1&appkey=j13Yk21Jzx108&lgid=u_121&symbol=gdp
+https://www.tapx.io/api/v0.1/create_lgid?appid=1&appkey=j13Yk21Jzx108&lgid=u_121&symbol=gdp
