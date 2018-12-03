@@ -1,4 +1,4 @@
-**Description** : Get Brander Token Balance 
+**Description** : Get Brander Token Status 
 
 ***
 
