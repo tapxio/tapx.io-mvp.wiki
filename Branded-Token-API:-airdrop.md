@@ -1,4 +1,4 @@
-**Description** : airdrop branded token. 
+**Description** : airdrop branded token to `ledger id` **or** `eos account`
 
 ***
 
@@ -18,8 +18,9 @@
 | `appid`           | true     | string     |         | app id for branded token |
 | `appkey`          | true     | string     |         | app key for branded token |
 | `symbol`        | true     | string     |         | the symbol for branded token. |
-| `to_lgid`        | true     | string     |         | airdrop to ledger account id |
 | `asset`        | true     | float     |         | the count of transferred branded token. |
+| `to_lgid`        | false     | string     |         | airdrop to ledger account id |
+| `to_eos_account`        | false     | string     |         | airdrop to eos account name |
 
 ***
 
@@ -33,5 +34,6 @@ The response is a json string. The json string include follows.
 | ----------------- |:--------:|:----------:|:-------:|:----------------------|
 | `result`          | true     | bool       |         | The result of the operation |
 | `result_text`     | false    | string     |         | The reason for the failed operation |
+| `data`     | false    | string     |         | The reason for the transaction info |
 
 ***
