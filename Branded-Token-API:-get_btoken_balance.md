@@ -1,4 +1,4 @@
-**Description** : Get Brander Token Balance 
+**Description** : get brander token balance by `ledger id` **or** `eos account`
 
 ***
 
@@ -18,7 +18,8 @@
 | `appid`           | true     | string     |         | app id for branded token |
 | `appkey`          | true     | string     |         | app key for branded token |
 | `symbol`        | true     | string     |         | the symbol for branded token. |
-| `lgid`           | true     | string      |         | the ledger id (a-z 0-5)|
+| `lgid`           | false     | string      |         | the ledger id (a-z 0-5)|
+| `eos_account`           | false     | string      |         | the eos account name|
 
 ***
 
