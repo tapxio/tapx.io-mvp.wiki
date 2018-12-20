@@ -10,3 +10,5 @@ Branded token APIs:
 4. get brander token status: https://github.com/tapxio/tapx.io-mvp/wiki/Branded-Token-API:-get_btoken_status
 
 5. airdrop branded token to ledger id or eos account: https://github.com/tapxio/tapx.io-mvp/wiki/Branded-Token-API:-airdrop
+
+6. transfer branded token ledger id to eos account: https://github.com/tapxio/tapx.io-mvp/wiki/Branded-Token-API:-transfer_to_eos
