@@ -17,7 +17,7 @@
 | ----------------- |:--------:|:----------:|:-------:|:----------------------|
 | `appid`           | true     | string     |         | app id for branded token |
 | `appkey`          | true     | string     |         | app key for branded token |
-| `lgid`           | true     | string      |         | the ledger id (a-z 0-5)|
+| `lgid`           | true     | string      |         | the ledger id ("a-z" and "0-5") `e.g:` 50ac1|
 | `symbol`        | true     | string     |         | the symbol for branded token. |
 
 ***
