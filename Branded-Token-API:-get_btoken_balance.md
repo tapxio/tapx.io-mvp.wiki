@@ -18,7 +18,7 @@
 | `appid`           | true     | string     |         | app id for branded token |
 | `appkey`          | true     | string     |         | app key for branded token |
 | `symbol`        | true     | string     |         | the symbol for branded token. |
-| `lgid`           | false     | string      |         | the ledger id (a-z 0-5)|
+| `lgid`           | false     | string      |         | the ledger id|
 | `eos_account`           | false     | string      |         | the eos account name|
 
 ***
