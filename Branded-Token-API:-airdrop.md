@@ -2,7 +2,7 @@
 
 ***
 
-**URL** : https://www.tapx.io/api/v0.1/airdrop
+**URL** : https://api.tapx.io/api/v1/airdrop
 
 ***
 
