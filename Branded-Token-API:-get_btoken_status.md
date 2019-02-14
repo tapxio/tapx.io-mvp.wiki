@@ -2,7 +2,7 @@
 
 ***
 
-**URL** : https://www.tapx.io/api/v0.1/get_btoken_status
+**URL** : https://api.tapx.io/api/v1/get_btoken_status
 
 ***
 
