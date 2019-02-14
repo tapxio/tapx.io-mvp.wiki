@@ -2,7 +2,7 @@
 
 ***
 
-**URL** : https://www.tapx.io/api/v0.1/transfer_in_lg
+**URL** : https://api.tapx.io/api/v1/transfer_in_lg
 
 ***
 
