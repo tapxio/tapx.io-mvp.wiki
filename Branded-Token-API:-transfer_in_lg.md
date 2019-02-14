@@ -35,10 +35,3 @@ The response is a json string. The json string include follows.
 | `result`          | true     | bool       |         | The result of the operation |
 | `result_text`     | false    | string     |         | The reason for the failed operation |
 
-***
-
-**Sample** : 
-
-***
-
-https://www.tapx.io/api/v0.1/transfer_in_lg?appid=YOU_APP_ID&appkey=YOU_APP_KEY&symbol=YOU_SYMBOL&lgid=YOU_LGID&asset=100
