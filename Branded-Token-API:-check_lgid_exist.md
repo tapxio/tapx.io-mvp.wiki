@@ -2,7 +2,7 @@
 
 ***
 
-**URL** : https://www.tapx.io/api/v0.1/check_lgid_exist
+**URL** : https://api.tapx.io/api/v1/check_lgid_exist
 
 ***
 
