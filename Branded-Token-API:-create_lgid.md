@@ -33,10 +33,3 @@ The response is a json string. The json string include follows.
 | `result`          | true     | bool       |         | The result of operation |
 | `result_text`     | false    | string     |         | The reason of failed operation|
 
-***
-
-**Sample** : 
-
-***
-
-https://www.tapx.io/api/v0.1/create_lgid?appid=YOU_APP_ID&appkey=YOU_APP_KEY&symbol=YOU_SYMBOL&lgid=YOU_LGID
